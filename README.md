@@ -10,11 +10,11 @@
 
 <p align="center"><img src="h-web.svg" width="100%" alt="web"/></p>
 
-<p align="center"><img src="web.svg" width="100%" alt="React, Next.js, Node.js, React Native, Flutter, Tailwind, Three.js, SolidJS, Tauri, Flask, Laravel"/></p>
+<p align="center"><img src="web.svg" width="100%" alt="React, Next.js, Node.js, React Native, Flutter, Tailwind, Three.js, Tauri, Flask"/></p>
 
 <p align="center"><img src="h-data.svg" width="100%" alt="data"/></p>
 
-<p align="center"><img src="data.svg" width="100%" alt="PostgreSQL, MySQL, Firebase, Supabase, Grafana, Docker, Jupyter, Kaggle, XGBoost, LightGBM, Prophet"/></p>
+<p align="center"><img src="data.svg" width="100%" alt="PostgreSQL, MySQL, Firebase, Supabase, Grafana, Docker, Jupyter, Kaggle"/></p>
 
 <p align="center"><img src="h-eng.svg" width="100%" alt="eng"/></p>
 
@@ -22,7 +22,7 @@
 
 <p align="center"><img src="h-tools.svg" width="100%" alt="tools"/></p>
 
-<p align="center"><img src="tools.svg" width="100%" alt="Git, GitHub, Figma, Asana, Overleaf, LaTeX, Colab, Canva"/></p>
+<p align="center"><img src="tools.svg" width="100%" alt="Git, GitHub, Figma, Asana, Overleaf, LaTeX, Canva"/></p>
 
 <p align="center"><img src="divider.svg" width="100%" alt=""/></p>
 
